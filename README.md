@@ -8,6 +8,7 @@
 | Skill | 用途 | 觸發時機 |
 |---|---|---|
 | [`ga4-traffic-diagnosis`](./ga4-traffic-diagnosis) | GA4 流量異常診斷：用 GA4＋GSC 交叉找出某天某來源暴增/暴跌的根因 | 問「為什麼某天流量暴增/暴跌」「google/organic 哪來的」「哪幾篇高流量」時 |
+| [`voice-script-to-audio`](./voice-script-to-audio) | 文字腳本 → 純語音旁白音檔：用 macOS `say`＋`afconvert`，正確處理停頓留白 | 有冥想/放鬆/有聲稿腳本，想做成單人朗讀的語音檔（含「停頓 X 秒」留白）時 |
 
 ## 安裝
 
